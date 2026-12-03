@@ -1,0 +1,42 @@
+/* Configuración global: permite un desplazamiento suave (smooth scrolling) al hacer clic en los enlaces del menú */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilización de la sección principal de portada (Hero) con fondo oscuro y superposición de imagen */
+.hero-section {
+    min-height: 90vh;
+    background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    padding-top: 70px;
+}
+
+/* Efecto visual de elevación (hover) para las tarjetas de paquetes turísticos */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Ajuste uniforme para las imágenes superiores de las tarjetas */
+.card-img-top {
+    height: 210px;
+    object-fit: cover;
+}
+
+/* Estilos y efectos de zoom para las imágenes de la galería */
+.galeria-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.galeria-img:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
