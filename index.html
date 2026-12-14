@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Asegura que el ancho se adapte correctamente en celulares y tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto Cardinal Travel | Donde empieza tu próxima historia</title>
+
+    <!-- Bootstrap 5 CSS desde CDN oficial -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons desde CDN oficial -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- Hoja de estilos CSS3 personalizada -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<!-- Scrollspy de Bootstrap 5 para resaltar el enlace activo al hacer scroll -->
+<body data-bs-spy="scroll" data-bs-target="#navbarPrincipal" data-bs-offset="80">
+
+    <!-- ENCABEZADO Y BARRA DE NAVEGACIÓN RESPONSIVA DE BOOTSTRAP 5 -->
+    <header>
+        <nav id="navbarPrincipal" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-info" href="#inicio">
+                    <i class="bi bi-compass-fill me-2"></i>Punto Cardinal Travel
+                </a>
+                <!-- Botón hamburguesa para pantallas móviles -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNavegacion">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicios">Paquetes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN 1: INICIO (Presentación principal y llamada a la acción) -->
+        <section id="inicio" class="hero-section d-flex align-items-center text-white text-center">
+            <div class="container">
+                <h1 class="display-3 fw-bold mb-3">Punto Cardinal Travel</h1>
+                <p class="lead mb-3 fst-italic text-info mx-auto" style="max-width: 700px;">
+                    "Donde empieza tu próxima historia."
+                </p>
+                <p class="mb-4 text-light mx-auto" style="max-width: 650px;">
+                    Diseñamos experiencias inolvidables alrededor del mundo. Paquetes todo incluido, guías expertos y atención personalizada en Guaraníes.
+                </p>
+                <a href="#servicios" class="btn btn-info btn-lg fw-semibold px-4 py-2 me-2 mb-2 text-dark">
+                    <i class="bi bi-compass me-2"></i>Ver Paquetes
+                </a>
+                <a href="#contacto" class="btn btn-outline-light btn-lg px-4 py-2 mb-2">
+                    Cotizar Viaje
+                </a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: NOSOTROS -->
+        <section id="nosotros" class="py-5 bg-light">
+            <div class="container py-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Equipo de Punto Cardinal Travel" class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="badge bg-info text-dark mb-2 px-3 py-2">Sobre Nosotros</span>
+                        <h2 class="fw-bold mb-3">Guiando tus pasos hacia los mejores destinos</h2>
+                        <p class="text-muted">
+                            En <strong>Punto Cardinal Travel</strong> entendemos que cada viajero es único. Trazamos rutas memorables que combinan confort, seguridad y aventura, con tarifas claras en Guaraníes.
+                        </p>
+                        <div class="row mt-4 g-3">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-start">
+                                    <i class="bi bi-shield-check text-info fs-3 me-3"></i>
+                                    <div>
+                                        <h5 class="fw-bold mb-1">Viajes Seguros</h5>
+                                        <p class="small text-muted mb-0">Asistencia integral y soporte 24/7 en destino.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-start">
+                                    <i class="bi bi-award text-info fs-3 me-3"></i>
+                                    <div>
+                                        <h5 class="fw-bold mb-1">Calidad Garantizada</h5>
+                                        <p class="small text-muted mb-0">Alianzas con hoteles y operadores certificados.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: SERVICIOS / PAQUETES TURÍSTICOS (Grid + Cards de Bootstrap 5 en Guaraníes) -->
+        <section id="servicios" class="py-5">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <span class="badge bg-dark text-info mb-2 px-3 py-2">Nuestros Destinos</span>
+                    <h2 class="fw-bold">Paquetes Turísticos Destacados</h2>
+                    <p class="text-muted">Tarifas expresadas en Guaraníes (Gs.). Revisa los detalles o consulta directo.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Paquete 1 -->
+                    <article class="col-md-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm hover-card">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Playas del Caribe">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge bg-primary">7 Días / 6 Noches</span>
+                                    <span class="fw-bold text-success fs-5">Gs. 6.942.000</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Paraíso en el Caribe</h5>
+                                <p class="card-text text-muted small">Vuelos incluidos, resort todo incluido frente al mar, excursión en catamarán y traslados.</p>
+                                <div class="d-grid gap-2 mt-auto">
+                                    <!-- Abre Modal nativo de Bootstrap 5 con información ampliada -->
+                                    <button type="button" class="btn btn-sm btn-outline-info text-dark fw-semibold btn-detalle-paquete"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#modalDetallePaquete"
+                                        data-titulo="Paraíso en el Caribe"
+                                        data-duracion="7 Días / 6 Noches"
+                                        data-precio="Gs. 6.942.000"
+                                        data-incluye="Pasajes aéreos ida y vuelta, 6 noches en resort All-Inclusive, paseo en catamarán y traslados privados.">
+                                        <i class="bi bi-eye me-1"></i>Ver itinerario rápido
+                                    </button>
+                                    <!-- Autoselecciona en el formulario de contacto -->
+                                    <button type="button" class="btn btn-dark w-100 seleccionar-paquete" data-destino="Paraíso en el Caribe (Gs. 6.942.000)">
+                                        Consultar este paquete
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Paquete 2 -->
+                    <article class="col-md-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm hover-card">
+                            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Aventura en los Andes">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge bg-primary">5 Días / 4 Noches</span>
+                                    <span class="fw-bold text-success fs-5">Gs. 4.836.000</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Aventura en la Cordillera</h5>
+                                <p class="card-text text-muted small">Senderismo guiado, alojamiento en cabañas de montaña, desayunos regionales y equipo de trekking.</p>
+                                <div class="d-grid gap-2 mt-auto">
+                                    <button type="button" class="btn btn-sm btn-outline-info text-dark fw-semibold btn-detalle-paquete"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#modalDetallePaquete"
+                                        data-titulo="Aventura en la Cordillera"
+                                        data-duracion="5 Días / 4 Noches"
+                                        data-precio="Gs. 4.836.000"
+                                        data-incluye="4 noches en cabaña de montaña, guías de trekking certificados, desayunos típicos y seguro de aventura.">
+                                        <i class="bi bi-eye me-1"></i>Ver itinerario rápido
+                                    </button>
+                                    <button type="button" class="btn btn-dark w-100 seleccionar-paquete" data-destino="Aventura en la Cordillera (Gs. 4.836.000)">
+                                        Consultar este paquete
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Paquete 3 -->
+                    <article class="col-md-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm hover-card">
+                            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Tour Cultural Europa">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge bg-primary">10 Días / 9 Noches</span>
+                                    <span class="fw-bold text-success fs-5">Gs. 11.310.000</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Ruta Cultural Europea</h5>
+                                <p class="card-text text-muted small">Recorrido por ciudades históricas, entradas a museos principales, tren de alta velocidad y guía bilingüe.</p>
+                                <div class="d-grid gap-2 mt-auto">
+                                    <button type="button" class="btn btn-sm btn-outline-info text-dark fw-semibold btn-detalle-paquete"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#modalDetallePaquete"
+                                        data-titulo="Ruta Cultural Europea"
+                                        data-duracion="10 Días / 9 Noches"
+                                        data-precio="Gs. 11.310.000"
+                                        data-incluye="Hoteles céntricos con desayuno, pases de tren interurbano, entradas a museos y coordinación bilingüe.">
+                                        <i class="bi bi-eye me-1"></i>Ver itinerario rápido
+                                    </button>
+                                    <button type="button" class="btn btn-dark w-100 seleccionar-paquete" data-destino="Ruta Cultural Europea (Gs. 11.310.000)">
+                                        Consultar este paquete
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENTE MODAL NATIVO DE BOOTSTRAP 5 (Itinerario rápido) -->
+        <div class="modal fade" id="modalDetallePaquete" tabindex="-1" aria-labelledby="modalTituloPaquete" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content rounded-4 border-0 shadow">
+                    <div class="modal-header bg-dark text-white rounded-top-4">
+                        <h5 class="modal-title fw-bold text-info" id="modalTituloPaquete">Detalle del Paquete</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-primary" id="modalDuracionPaquete">Duración</span>
+                            <span class="fw-bold text-success fs-5" id="modalPrecioPaquete">Gs. 0</span>
+                        </div>
+                        <p class="fw-semibold mb-1">¿Qué incluye este paquete?</p>
+                        <p class="text-muted mb-0" id="modalIncluyePaquete"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-info text-dark fw-bold" id="btnModalCotizar">
+                            <i class="bi bi-send me-1"></i>Ir a cotizar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 4: GALERÍA VISUAL -->
+        <section id="galeria" class="py-5 bg-dark text-white">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <span class="badge bg-info text-dark mb-2 px-3 py-2">Postales de Viaje</span>
+                    <h2 class="fw-bold">Galería de Experiencias</h2>
+                    <p class="text-secondary">Momentos capturados por nuestros viajeros alrededor del mundo.</p>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-6 col-md-4">
+                        <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=600&q=80" alt="Costa tropical" class="img-fluid rounded galeria-img">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80" alt="Lago entre montañas" class="img-fluid rounded galeria-img">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=600&q=80" alt="Canales históricos" class="img-fluid rounded galeria-img">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=600&q=80" alt="Globos aerostáticos" class="img-fluid rounded galeria-img">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80" alt="Bote en lago" class="img-fluid rounded galeria-img">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=80" alt="Campamento nocturno" class="img-fluid rounded galeria-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: CONTACTO CON FORMULARIO Y VALIDACIÓN JAVASCRIPT -->
+        <section id="contacto" class="py-5 bg-light">
+            <div class="container py-4">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card border-0 shadow-lg rounded-4">
+                            <div class="card-body p-4 p-md-5">
+                                <div class="text-center mb-4">
+                                    <h2 class="fw-bold">Planifica tu Viaje Hoy</h2>
+                                    <p class="text-muted">Completa tus datos y comienza a vivir tu próxima historia.</p>
+                                </div>
+
+                                <!-- Alerta dinámica de Bootstrap controlada por JavaScript -->
+                                <div id="alertaFormulario" class="alert d-none" role="alert"></div>
+
+                                <form id="formContacto" novalidate>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="nombre" class="form-label fw-semibold">Nombre Completo *</label>
+                                            <input type="text" class="form-control" id="nombre" placeholder="Ej. Ana Gómez" required>
+                                            <div class="invalid-feedback">Por favor ingresa tu nombre completo (mínimo 3 caracteres).</div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="correo" class="form-label fw-semibold">Correo Electrónico *</label>
+                                            <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com" required>
+                                            <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="destinoSelect" class="form-label fw-semibold">Paquete o Destino de Interés *</label>
+                                            <select class="form-select" id="destinoSelect" required>
+                                                <option value="">Selecciona una opción...</option>
+                                                <option value="Paraíso en el Caribe (Gs. 6.942.000)">Paraíso en el Caribe (Gs. 6.942.000)</option>
+                                                <option value="Aventura en la Cordillera (Gs. 4.836.000)">Aventura en la Cordillera (Gs. 4.836.000)</option>
+                                                <option value="Ruta Cultural Europea (Gs. 11.310.000)">Ruta Cultural Europea (Gs. 11.310.000)</option>
+                                                <option value="Viaje a Medida">Otro destino / Viaje personalizado</option>
+                                            </select>
+                                            <div class="invalid-feedback">Selecciona un paquete o destino de la lista.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="mensaje" class="form-label fw-semibold">Consulta o Detalles del Viaje *</label>
+                                            <textarea class="form-control" id="mensaje" rows="4" placeholder="Indica fechas estimadas, cantidad de pasajeros y dudas..." required></textarea>
+                                            <div class="invalid-feedback">Por favor escribe tu consulta (mínimo 10 caracteres).</div>
+                                        </div>
+                                        <div class="col-12 mt-4">
+                                            <button type="submit" class="btn btn-info w-100 py-2 fw-bold text-dark">
+                                                <i class="bi bi-send-fill me-2"></i>Enviar Consulta
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-dark text-white py-4 border-top border-secondary">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <span class="fw-bold text-info"><i class="bi bi-compass-fill me-2"></i>Punto Cardinal Travel</span>
+                    <p class="small text-secondary mb-0 mt-1">"Donde empieza tu próxima historia." © 2026. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#inicio" class="text-white text-decoration-none me-3 fs-5" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#inicio" class="text-white text-decoration-none me-3 fs-5" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#inicio" class="text-white text-decoration-none fs-5" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle (incluye Popper para Modales, Collapse y Scrollspy) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Script personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
